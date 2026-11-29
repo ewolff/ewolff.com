@@ -13,8 +13,11 @@ title: Schedule
 | 2027-02-02 10:00 | [Kollaborative Modellierung auch jenseits von EventStorming – Architektur als Teamkompetenz](https://www.oop-konferenz.de/de/programm/konferenzprogramm/di-3-1) with Tom Asel at [OOP Conference](https://www.oop-konferenz.de) |
 | 2027-02-03 16:50 | [Der richtige fachliche Schnitt: Wege zu besseren Architekturen](https://www.oop-konferenz.de/de/programm/konferenzprogramm/mi-23-1) at [OOP Conference](https://www.oop-konferenz.de) |
 | 2027-02-23 13:00 | [DDD saniert Legacy Training](https://www.socreatory.com/de/events/ddd-legacy-sanierung-online-35ac86c95b3e) |
-| 2027-03-01 - ß3 | [iSAQB-Training Flexible Architekturen](https://www.socreatory.com/de/trainings/flex/events/2711755de345) in Hamburg | 
+| 2027-03-01 - 03 | [iSAQB-Training Flexible Architekturen](https://www.socreatory.com/de/trainings/flex/events/2711755de345) in Hamburg | 
 | 2027-04-20 - 22 | [iSAQB-Training Flexible Architekturen](https://www.socreatory.com/de/trainings/flex/events/f0a28d4c4d01) online | 
+| 2027-05-10 - 14 | [Das Business wartet nicht auf deine Architekturmigration!](https://jax.de/software-architecture/architektur-migration-business) at [JAX 2027](https://jax.de/mainz/) |
+| 2027-05-10 - 14 | [Menschen und KI im Feedback-Loop der Softwareentwicklung](https://jax.de/engineering-im-wandel/menschen-ki-feedback-loop-softwareentwicklung) at [JAX 2027](https://jax.de/mainz/) |
+| 2027-05-10 - 14 | [Workshop: Architektur im KI-Zeitalter - Zwischen Medien-Hype und Alltags-Realität](https://jax.de/software-architecture/software-architektur-ki-workshop) at [JAX 2027](https://jax.de/mainz/) |
 | 2027-06-28 - 30 | [iSAQB-Training Kollaborative Software-Modellierung](https://www.socreatory.com/de/events/cosmo-online-f05f7b579047) online | 
 
 And [Software Architektur im Stream](https://software-architektur.tv/).
