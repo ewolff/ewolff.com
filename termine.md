@@ -11,6 +11,7 @@ layout: de
 | 2027-02-03 16:50 | [Der richtige fachliche Schnitt: Wege zu besseren Architekturen](https://www.oop-konferenz.de/de/programm/vortrag/151-der-richtige-fachliche-schnitt-wege-zu-besseren-architekturen) bei der [OOP](https://www.oop-konferenz.de) |
 | 2027-02-23 13:00 | [DDD saniert Legacy Training](https://www.socreatory.com/de/events/ddd-legacy-sanierung-online-35ac86c95b3e) |
 | 2027-03-01-03 | [iSAQB-Training Flexible Architekturen](https://www.socreatory.com/de/trainings/flex/events/2711755de345) in Hamburg | 
+| 2027-04-13-15 | [iSAQB-Training Kollaborative Software-Modellierung](https://www.socreatory.com/de/events/cosmo-hamburg-275f890b9ca8) in Hamburg |
 | 2027-04-20-22 | [iSAQB-Training Flexible Architekturen](https://www.socreatory.com/de/trainings/flex/events/f0a28d4c4d01) online | 
 | 2027-05-10-14 | [Das Business wartet nicht auf deine Architekturmigration!](https://jax.de/software-architecture/architektur-migration-business) bei der [JAX 2027](https://jax.de/mainz/) |
 | 2027-05-10-14 | [Menschen und KI im Feedback-Loop der Softwareentwicklung](https://jax.de/engineering-im-wandel/menschen-ki-feedback-loop-softwareentwicklung) bei der [JAX 2027](https://jax.de/mainz/) |
